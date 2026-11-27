@@ -6,7 +6,8 @@ plus a fake ERP (mock) with WS-Security and 13 unit tests. Standard library only
 ## Run
 
 ```bash
-cd code
+git clone https://github.com/Lidan2001/NovaBait-getorderstatus.git
+cd NovaBait-getorderstatus
 python3 -m unittest -v        # 13 tests, about 1 second
 python3 soap_mock.py          # optional: the fake ERP on http://127.0.0.1:8089/orders
 ```
